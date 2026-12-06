@@ -36,7 +36,7 @@ All architectures were implemented in **Keras** with ImageNet pre-trained weight
 
 | Confusion Matrix | ROC Curve (AUC = 0.960) |
 | :---: | :---: |
-| ![ResNet50V2 Confusion Matrix](assets/confusion_matrix.png) | ![ResNet50V2 ROC Curve](assets/roc_curve.png) |
+| ![ResNet50V2 Confusion Matrix](assets/ResNet50V2%20Confusion%20Matrix.png) | ![ResNet50V2 ROC Curve](assets/ResNet50V2%20ROC%20Curve.png) |
 
 ---
 
@@ -50,7 +50,15 @@ To move beyond cherry-picked visual overlays, all three XAI baselines were imple
 | **LIME** | `quickshift` segmentation (`kernel_size=4`, `max_dist=200`, `num_samples=1000`) | Captures localized superpixel contributions and pulmonary texture cues | Sensitive to segmentation hyperparameters; unstable across runs |
 | **KernelSHAP** | Perturbation baseline with `n_samples=5000` | Theoretically grounded, globally consistent pixel-level attributions; suppresses background noise | Computationally expensive; long runtimes make real-time clinical use impractical |
 
-![Grad-CAM, LIME, and SHAP Visualizations on ResNet50V2](assets/xai_comparison.png)
+### Visual Explainability Outputs (ResNet50V2)
+
+| Grad-CAM Localization | LIME Superpixel Explanation |
+| :---: | :---: |
+| ![ResNet50V2 Grad-CAM](assets/ResNet50V2%20GradCAM.png) | ![ResNet50V2 LIME](assets/ResNet50V2%20Lime.png) |
+
+**KernelSHAP Attribution Panel**
+
+![ResNet50V2 KernelSHAP](assets/ResNet50V2%20Shap.png)
 
 ---
 
