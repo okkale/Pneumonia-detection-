@@ -54,11 +54,11 @@ To move beyond cherry-picked visual overlays, all three XAI baselines were imple
 
 | Grad-CAM Localization | LIME Superpixel Explanation |
 | :---: | :---: |
-| ![ResNet50V2 Grad-CAM](assets/ResNet50V2%20GradCAM.png) | ![ResNet50V2 LIME](assets/ResNet50V2%20Lime.png) |
+| ![ResNet50V2 Grad-CAM](assets/ResNet50V2%20GradCAM.jpg) | ![ResNet50V2 LIME](assets/ResNet50V2%20Lime.png) |
 
 **KernelSHAP Attribution Panel**
 
-![ResNet50V2 KernelSHAP](assets/ResNet50V2%20Shap.png)
+![ResNet50V2 KernelSHAP](assets/ResNet50V2%20Shap.jpg)
 
 ---
 
