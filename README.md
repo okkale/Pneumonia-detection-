@@ -72,10 +72,17 @@ To move beyond cherry-picked visual overlays, all three XAI baselines were imple
 
 ## Repository Structure
 
+## Repository Structure
+
 ```text
 .
-├── assets/                  # Confusion matrix, ROC curve, and Grad-CAM/LIME/SHAP outputs
-├── notebooks/               # Model training, evaluation, and XAI benchmarking notebooks
-├── src/                     # Preprocessing, training, and explainability scripts
-├── requirements.txt         # Python dependencies
+├── assets/                     # Confusion matrix, ROC curve, and Grad-CAM/LIME/SHAP outputs
+├── models/                     # Trained model checkpoints / architecture configs
+├── scripts/                    # Utility and experiment helper scripts
+├── src/                        # Core preprocessing, model, and XAI modules
+├── setup.py                    # Environment and dataset setup script
+├── train.py / train2.py / train3.py              # CNN training scripts (VGG16, VGG19, ResNet50V2)
+├── evaluate.py / evaluate2.py / evaluate3.py     # Model evaluation & metric computation scripts
+├── visualize.py / visualize2.py / visualize3.py  # Explainable AI (Grad-CAM, LIME, KernelSHAP) pipelines
+├── requirements.txt            # Python dependencies
 └── README.md
