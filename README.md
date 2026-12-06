@@ -34,12 +34,9 @@ All architectures were implemented in **Keras** with ImageNet pre-trained weight
     *   **False Positive (Normal → Pneumonia):** 2.6%
     *   **False Negative (Pneumonia → Normal):** 7.8%
 
-<!-- Export Figures 2 & 3 from the PDF into assets/ and uncomment below -->
-<!--
 | Confusion Matrix | ROC Curve (AUC = 0.960) |
 | :---: | :---: |
 | ![ResNet50V2 Confusion Matrix](assets/confusion_matrix.png) | ![ResNet50V2 ROC Curve](assets/roc_curve.png) |
--->
 
 ---
 
@@ -53,8 +50,7 @@ To move beyond cherry-picked visual overlays, all three XAI baselines were imple
 | **LIME** | `quickshift` segmentation (`kernel_size=4`, `max_dist=200`, `num_samples=1000`) | Captures localized superpixel contributions and pulmonary texture cues | Sensitive to segmentation hyperparameters; unstable across runs |
 | **KernelSHAP** | Perturbation baseline with `n_samples=5000` | Theoretically grounded, globally consistent pixel-level attributions; suppresses background noise | Computationally expensive; long runtimes make real-time clinical use impractical |
 
-<!-- Export Figure 4 from the PDF into assets/xai_comparison.png and uncomment below -->
-<!-- ![Grad-CAM, LIME, and SHAP Visualizations on ResNet50V2](assets/xai_comparison.png) -->
+![Grad-CAM, LIME, and SHAP Visualizations on ResNet50V2](assets/xai_comparison.png)
 
 ---
 
