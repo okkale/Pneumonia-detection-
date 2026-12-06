@@ -93,4 +93,19 @@ tb_logs/
 # results/
 results/
 
-data3.rar
+
+
+# Datasets & archives (exceeds GitHub 100MB limit)
+data2/
+data3/
+*.rar
+*.zip
+
+# Saved model weights (ignore if >100MB; keep folder via .gitkeep if needed)
+models/*.h5
+models/*.keras
+
+# Editor / AI assistant metadata & scratch files
+.sixth/
+emergency_save.py
+status.txt
