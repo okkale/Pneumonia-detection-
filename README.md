@@ -111,7 +111,7 @@ If you reference this benchmark or findings, please cite our IEEE CCGE 2026 pape
 ```bibtex
 @inproceedings{kale2026pneumonia,
   title     = {CNN Driven Pneumonia Detection using Explainable AI Methods},
-  author    = {Kale, Omkar Kisan and Salunke, Sahil Vitthal and Shinde, Sagar B. and Thomake, Pratik Sudarshan and Patil, Pramod and Patil, Rahul},
+  author    = {Kale Omkar Kisan and Salunke Sahil Vitthal and Shinde Sagar B. and Thomake Pratik Sudarshan and Patil Pramod and Patil Rahul},
   booktitle = {2026 IEEE International Conference on CCGE},
   year      = {2026},
   doi       = {10.1109/CCGE67142.2026.11581828}
